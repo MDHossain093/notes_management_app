@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import 'firebase_options.dart';
-// TODO(milestone-5): import 'screens/notes_screen.dart';
+import 'screens/notes_screen.dart';
 
 /// Entry point — initialises Firebase before running the widget tree.
 Future<void> main() async {
@@ -97,10 +97,8 @@ class NotesApp extends StatelessWidget {
         ),
       ),
 
-      // TODO(milestone-5): Replace placeholder with NotesScreen().
-      home: const Scaffold(
-        body: Center(child: CircularProgressIndicator()),
-      ),
+      // Home screen — Notes List
+      home: const NotesScreen(),
     );
   }
 }
